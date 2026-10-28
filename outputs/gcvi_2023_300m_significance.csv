@@ -1,26 +1,101 @@
-state,ESRI cropland,"Jordi, 1 model","Jordi, 20 models",raw
-Andhra Pradesh,False,False,False,False
-Assam,False,False,False,False
-Bihar,True,True,True,True
-Chhattisgarh,True,True,True,False
-Gujarat,False,False,False,False
-Haryana,True,False,False,True
-Himachal Pradesh,False,False,False,False
-Jharkhand,False,False,False,False
-Karnataka,False,False,False,False
-Kerala,False,False,False,False
-Madhya Pradesh,False,True,True,False
-Maharashtra,True,True,False,True
-Manipur,False,False,False,False
-Meghalaya,False,False,False,False
-Mizoram,False,False,False,False
-Nagaland,False,False,False,True
-Odisha,False,False,False,False
-Punjab,True,True,True,True
-Rajasthan,False,False,False,False
-Tamil Nadu,False,False,False,False
-Telangana,False,True,True,False
-Tripura,False,False,False,True
-Uttar Pradesh,False,True,False,False
-Uttarakhand,False,False,False,False
-West Bengal,False,True,False,False
+state,cond,p,p_adj,bonf_sig
+Haryana,raw,1.648153334437064e-07,1.648153334437064e-05,True
+Madhya Pradesh,"Jordi, 1 model",3.5155394115972865e-07,3.515539411597287e-05,True
+Bihar,"Jordi, 1 model",2.2840612485978836e-06,0.00022840612485978837,True
+Bihar,"Jordi, 20 models",2.0727808925677368e-05,0.002072780892567737,True
+Chhattisgarh,"Jordi, 20 models",2.9297854371215693e-05,0.0029297854371215693,True
+Chhattisgarh,"Jordi, 1 model",3.7019406525285256e-05,0.0037019406525285255,True
+Haryana,ESRI cropland,4.822372850999025e-05,0.004822372850999025,True
+Chhattisgarh,ESRI cropland,0.00011581131052359029,0.011581131052359028,True
+Punjab,ESRI cropland,0.00033647779203282703,0.033647779203282706,True
+Punjab,"Jordi, 1 model",0.000409378375818536,0.040937837581853605,True
+Maharashtra,raw,0.000596676134748503,0.0596676134748503,False
+Punjab,"Jordi, 20 models",0.0007809279012948813,0.07809279012948814,False
+Punjab,raw,0.0008295411155190046,0.08295411155190045,False
+Bihar,ESRI cropland,0.000836165667845909,0.08361656678459091,False
+Tripura,raw,0.001178819117567939,0.11788191175679388,False
+Bihar,raw,0.001995043024817112,0.1995043024817112,False
+Telangana,"Jordi, 20 models",0.0025417845968096647,0.2541784596809665,False
+Nagaland,raw,0.003546116224197822,0.35461162241978217,False
+Maharashtra,ESRI cropland,0.0046274546665443835,0.46274546665443833,False
+Madhya Pradesh,"Jordi, 20 models",0.005072086502186481,0.507208650218648,False
+Telangana,"Jordi, 1 model",0.006288166365276154,0.6288166365276154,False
+West Bengal,"Jordi, 1 model",0.008305029279823442,0.8305029279823443,False
+Maharashtra,"Jordi, 1 model",0.010254521952631667,1.0,False
+Uttar Pradesh,"Jordi, 1 model",0.010398696597015812,1.0,False
+Karnataka,"Jordi, 20 models",0.02311576840867919,1.0,False
+Maharashtra,"Jordi, 20 models",0.03570540878876642,1.0,False
+Tamil Nadu,"Jordi, 1 model",0.04010665008670635,1.0,False
+Mizoram,raw,0.042259933304955956,1.0,False
+Himachal Pradesh,ESRI cropland,0.04721039686907675,1.0,False
+Telangana,ESRI cropland,0.04816111545692869,1.0,False
+West Bengal,"Jordi, 20 models",0.04892317445107878,1.0,False
+Karnataka,"Jordi, 1 model",0.0495887696682038,1.0,False
+Rajasthan,raw,0.05079704515771168,1.0,False
+Uttarakhand,"Jordi, 1 model",0.07806293845464744,1.0,False
+Uttarakhand,"Jordi, 20 models",0.08412404576508387,1.0,False
+Uttar Pradesh,"Jordi, 20 models",0.09215015509608265,1.0,False
+West Bengal,raw,0.10628726004399201,1.0,False
+Himachal Pradesh,"Jordi, 20 models",0.11660440713441013,1.0,False
+Chhattisgarh,raw,0.12722880162138397,1.0,False
+Himachal Pradesh,"Jordi, 1 model",0.13725399167941163,1.0,False
+Assam,ESRI cropland,0.15084075394745017,1.0,False
+Uttar Pradesh,ESRI cropland,0.1575427498855669,1.0,False
+Tamil Nadu,raw,0.16780485471138123,1.0,False
+Kerala,raw,0.18019336298370633,1.0,False
+Karnataka,raw,0.18289345068116525,1.0,False
+Rajasthan,ESRI cropland,0.1975871533127429,1.0,False
+Kerala,ESRI cropland,0.19817178541397606,1.0,False
+Tripura,ESRI cropland,0.20380946817577777,1.0,False
+Odisha,ESRI cropland,0.2093416716811953,1.0,False
+Tamil Nadu,ESRI cropland,0.21137091921907755,1.0,False
+Gujarat,"Jordi, 1 model",0.2167086221454564,1.0,False
+Uttarakhand,ESRI cropland,0.24125799323445726,1.0,False
+Tripura,"Jordi, 1 model",0.2687577159467655,1.0,False
+Rajasthan,"Jordi, 20 models",0.2809034834754952,1.0,False
+Assam,"Jordi, 20 models",0.28435613973001533,1.0,False
+Assam,"Jordi, 1 model",0.28467003596678614,1.0,False
+Haryana,"Jordi, 20 models",0.2971011732670581,1.0,False
+Nagaland,"Jordi, 20 models",0.30030790935970036,1.0,False
+Gujarat,"Jordi, 20 models",0.30484505840548715,1.0,False
+Mizoram,"Jordi, 1 model",0.30859056345986347,1.0,False
+Jharkhand,ESRI cropland,0.33567682304415636,1.0,False
+Uttar Pradesh,raw,0.3374984694716389,1.0,False
+Kerala,"Jordi, 20 models",0.36528035535410086,1.0,False
+Nagaland,"Jordi, 1 model",0.36756356559594267,1.0,False
+Madhya Pradesh,raw,0.3694591668239236,1.0,False
+Karnataka,ESRI cropland,0.38487559036068136,1.0,False
+Jharkhand,"Jordi, 1 model",0.4077429382133169,1.0,False
+Tripura,"Jordi, 20 models",0.42331988235930557,1.0,False
+Odisha,raw,0.424749520642738,1.0,False
+Kerala,"Jordi, 1 model",0.42970119121424816,1.0,False
+Andhra Pradesh,raw,0.451799404918946,1.0,False
+Uttarakhand,raw,0.45724070374629516,1.0,False
+Meghalaya,"Jordi, 1 model",0.45962970551317334,1.0,False
+Tamil Nadu,"Jordi, 20 models",0.46691780500973157,1.0,False
+Odisha,"Jordi, 20 models",0.4823511462915773,1.0,False
+Manipur,raw,0.5393261002050149,1.0,False
+Haryana,"Jordi, 1 model",0.5416781015469139,1.0,False
+West Bengal,ESRI cropland,0.54191751323922,1.0,False
+Manipur,"Jordi, 20 models",0.556518253430724,1.0,False
+Manipur,ESRI cropland,0.6066087651732701,1.0,False
+Andhra Pradesh,"Jordi, 20 models",0.6092936724996679,1.0,False
+Meghalaya,raw,0.614195420034697,1.0,False
+Meghalaya,"Jordi, 20 models",0.6147593954466004,1.0,False
+Odisha,"Jordi, 1 model",0.6187547216884054,1.0,False
+Mizoram,"Jordi, 20 models",0.6196827708607812,1.0,False
+Jharkhand,raw,0.6325789952298214,1.0,False
+Gujarat,raw,0.6527126505255606,1.0,False
+Himachal Pradesh,raw,0.6793248997926985,1.0,False
+Jharkhand,"Jordi, 20 models",0.6959067268882597,1.0,False
+Assam,raw,0.705971792344102,1.0,False
+Madhya Pradesh,ESRI cropland,0.7352534398331458,1.0,False
+Nagaland,ESRI cropland,0.7954277215170291,1.0,False
+Manipur,"Jordi, 1 model",0.8397332425990023,1.0,False
+Rajasthan,"Jordi, 1 model",0.8654203171583068,1.0,False
+Andhra Pradesh,ESRI cropland,0.9299937989753481,1.0,False
+Mizoram,ESRI cropland,0.9413732664535674,1.0,False
+Gujarat,ESRI cropland,0.9426725389705038,1.0,False
+Telangana,raw,0.9591584551439971,1.0,False
+Andhra Pradesh,"Jordi, 1 model",0.9686984269235407,1.0,False
+Meghalaya,ESRI cropland,0.9828568115426181,1.0,False
